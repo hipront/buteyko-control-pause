@@ -1,0 +1,21 @@
+# Internal project docs (not for public repo)
+CLAUDE.md
+BACKLOG.md
+TZ.md
+
+# User data (never commit real measurements)
+cp_history.json
+
+# Build artifacts
+dist/
+dist_test/
+dist_release/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+
+# Test-mode marker (created only transiently during test builds)
+TESTMODE
